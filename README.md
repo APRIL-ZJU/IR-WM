@@ -66,4 +66,8 @@ If you find our project useful, please kindly cite us via:
   year={2024}
 
 }
+```
+
+## Reproduce by Yuxin Kang (康宇鑫)
+The code is readable and standardized. The experimental results are reproducible and reached SOTA.
 
